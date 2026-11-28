@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin 2.x compiler cache
+/.kotlin/
+
+# Android Studio / IntelliJ project settings
+/.idea/
+
+# Claude Code: personal settings and locally installed skills
+/.claude/settings.local.json
+/.claude/skills/
+
+# Locally installed agent skills (OpenSpec)
+/.agents/
+
+# OpenSpec specs and changes
+/openspec/
