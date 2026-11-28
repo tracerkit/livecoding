@@ -27,14 +27,9 @@ class LandingScreenViewModel(
 
     fun load() {
         viewModelScope.launch {
-
-
-
             //TODO: Change the architectural approach in a way you prefer for the big project
             // collect and combine all data from all data sources then expose to the ui through CandidatesUiState
             // Allowed to create classes, reorganize them
-            //
-
         }
     }
 }
